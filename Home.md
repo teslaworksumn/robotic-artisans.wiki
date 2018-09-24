@@ -12,3 +12,4 @@ Hardware Overview:
 [Hardware Introduction](https://github.com/teslaworksumn/guild-master/wiki/Overview-of-Hardware)
 
 Styling Guide:
+[Code Style](https://github.com/teslaworksumn/guild-master/wiki/Code-Styling)
