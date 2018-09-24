@@ -8,7 +8,7 @@ To get set up first
 3. Click the channels on the left side
 4. Search for guild and join!
 
-#Github:
+# Github:
 I'm going to assume that you found this based on the fact you are reading this.
 The link to main page:
 https://github.com/orgs/teslaworksumn/teams/guild-of-robotic-artisans
