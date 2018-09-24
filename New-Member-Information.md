@@ -35,6 +35,9 @@ https://sites.google.com/a/umn.edu/exceed/access-exceed
 # Tesla Works Email:
 You should already be receiving emails from the general Tesla Works group. If not talk to the project manager.
 
+# Setting up software to work on project
+I'll edit this later because I still don't know how to set up to work with this.
+
 # Overview of project
 Now time to get to the good stuff. You probably want to see how this project works.
 Below are two links, an overview of the software and an overview of the hardware. Go to them to learn about that part of the project. 
