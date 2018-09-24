@@ -15,8 +15,8 @@ https://github.com/orgs/teslaworksumn/teams/guild-of-robotic-artisans
 How to set up the repository. 
 1. Download git for your operating system.
 2. Open up your terminal
-3. Go to the directory to where you want to store the repository folder
-4. git clone https://github.com/teslaworksumn/guild-master.git
+3. Go to the directory to where you want to store the repository folder in your terminal
+4. Again in your terminal type: git clone https://github.com/teslaworksumn/guild-master.git
 Now you have the repository downloaded. You are most likely not going to be working directly on master. We will be checking out a new branch instead
 5. git checkout Circles
 Great now you have switched to the Circles branch!
