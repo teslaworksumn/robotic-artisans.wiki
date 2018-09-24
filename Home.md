@@ -6,5 +6,7 @@ New Member Information:
 [New Member Setup](https://github.com/teslaworksumn/guild-master/wiki/New-Member-Information)
 
 Software Overview:
+[Software Introduction](https://github.com/teslaworksumn/guild-master/wiki/Overview-of-Software)
 
 Hardware Overview:
+[Hardware Introduction](https://github.com/teslaworksumn/guild-master/wiki/Overview-of-Hardware)
