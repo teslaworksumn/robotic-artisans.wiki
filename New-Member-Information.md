@@ -1,6 +1,6 @@
 Welcome new member!
 Here is a quick guide on items you will need to set up.
-Slack:
+# Slack:
 Slack is what we use for communication. 
 To get set up first
 1. Get invited to the Tesla Works slack channel
@@ -8,7 +8,7 @@ To get set up first
 3. Click the channels on the left side
 4. Search for guild and join!
 
-# Github:
+# Github
 I'm going to assume that you found this based on the fact you are reading this.
 The link to main page:
 https://github.com/orgs/teslaworksumn/teams/guild-of-robotic-artisans
@@ -21,20 +21,20 @@ Now you have the repository downloaded. You are most likely not going to be work
 5. git checkout Circles
 Great now you have switched to the Circles branch!
 
-#Basecamp:
+# Basecamp:
 This is also where we should be communicating:
 https://launchpad.37signals.com/signin
 We don't really, that might change, if it does edit this page.
 Also it will be good to have because you can see information related to Tesla Works.
 
-#Lab Access:
+# Lab Access:
 You likely know if you have Exceed lab access or not. If you haven't taken a quiz to get it, you don't.
 Go to the following link and take the quiz to get access:
 https://sites.google.com/a/umn.edu/exceed/access-exceed
 
-#Tesla Works Email:
+# Tesla Works Email:
 You should already be receiving emails from the general Tesla Works group. If not talk to the project manager.
 
-#Overview of project
+# Overview of project
 Now time to get to the good stuff. You probably want to see how this project works.
 Below are two links, an overview of the software and an overview of the hardware. Go to them to learn about that part of the project. 
