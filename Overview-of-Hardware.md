@@ -10,3 +10,8 @@ The moving parts of the robot!
 
 # Grbl 1.1
 no clue what this is/does
+
+# 3D printing
+Looking to create a custom part? 3D print one. 
+<br>
+Click this [link](www.noreal.com) to learn more.
