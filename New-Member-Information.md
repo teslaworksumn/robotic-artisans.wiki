@@ -23,14 +23,14 @@ Great now you have switched to the Circles branch!
 
 # Basecamp:
 This is also where we should be communicating:
-https://launchpad.37signals.com/signin
+[Login Page](https://launchpad.37signals.com/signin)
 We don't really, that might change, if it does edit this page.
 Also it will be good to have because you can see general information related to Tesla Works.
 
 # Lab Access:
 You likely know if you have Exceed lab access or not. If you haven't taken a quiz to get it, you don't.
 Go to the following link and take the quiz to get access:
-https://sites.google.com/a/umn.edu/exceed/access-exceed
+[Link to Quiz](https://sites.google.com/a/umn.edu/exceed/access-exceed)
 
 # Tesla Works Email:
 You should already be receiving emails from the general Tesla Works group. If not talk to the project manager.
