@@ -30,7 +30,7 @@ Also it will be good to have because you can see general information related to 
 # Lab Access:
 You likely know if you have Exceed lab access or not. If you haven't taken a quiz to get it, you don't.
 Go to the following link and take the quiz to get access:
-[Link to Quiz](https://sites.google.com/a/umn.edu/exceed/access-exceed)
+[Link to 'Quiz'](https://sites.google.com/a/umn.edu/exceed/access-exceed)
 
 # Tesla Works Email:
 You should already be receiving emails from the general Tesla Works group. If not talk to the project manager.
