@@ -11,7 +11,7 @@ To get set up first
 # Github
 I'm going to assume that you found this based on the fact you are reading this.
 The link to main page:
-[here](https://github.com/orgs/teslaworksumn/teams/guild-of-robotic-artisans)
+[here](https://github.com/orgs/teslaworksumn/teams/guild-of-robotic-artisans)<br>
 How to set up the repository. 
 1. Download git for your operating system.
 2. Open up your terminal
