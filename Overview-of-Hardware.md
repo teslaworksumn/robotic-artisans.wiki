@@ -8,4 +8,5 @@ Gcode is loaded onto here in order to control the Servo motors.
 <br>
 The moving parts of the robot!
 
-# Gerbl 1.1
+# Grbl 1.1
+no clue what this is/does
