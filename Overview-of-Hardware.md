@@ -14,4 +14,4 @@ no clue what this is/does
 # 3D printing
 Looking to create a custom part? 3D print one. 
 <br>
-Click this [link](www.noreal.com) to learn more.
+Click this [link](https://github.com/teslaworksumn/guild-master/wiki/3D-Printing) to learn more.
