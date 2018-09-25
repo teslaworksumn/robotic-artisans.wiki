@@ -25,7 +25,7 @@ Great now you have switched to the Circles branch!
 This is also where we should be communicating:
 https://launchpad.37signals.com/signin
 We don't really, that might change, if it does edit this page.
-Also it will be good to have because you can see information related to Tesla Works.
+Also it will be good to have because you can see general information related to Tesla Works.
 
 # Lab Access:
 You likely know if you have Exceed lab access or not. If you haven't taken a quiz to get it, you don't.
