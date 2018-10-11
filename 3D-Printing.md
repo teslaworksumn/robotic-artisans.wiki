@@ -5,7 +5,7 @@ For creating a custom part we recommend using [Onshape](https://www.onshape.com/
 Onshape is a free C.A.D. tool that runs in your web browser.
 <br>
 <br>
-## Suggestions For Designing A Part
+#### Suggestions For Designing A Part
 The 3D printer is not the most accurate. When making a part with a hole, make the hole slightly larger than you expect it to be. This way you won't have holes that are too small to do anything with.
 <br>
 
